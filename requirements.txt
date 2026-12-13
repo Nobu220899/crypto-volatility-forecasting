@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+statsmodels
+arch
+scikit-learn
+lightgbm
+torch
+matplotlib
